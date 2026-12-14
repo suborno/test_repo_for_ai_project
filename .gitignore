@@ -1,0 +1,46 @@
+# Secrets & local IDE/MCP credentials (never commit bearer tokens or .env files)
+.cursor/mcp.json
+.claude/settings.local.json
+.env
+.env.*
+!.env.otel.example
+
+# Local hackathon hook-capture spool & session state
+.hk-capture/
+
+# Local Cursor plans / scratch
+.cursor/plans/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode, packaging, and test/typecheck caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Local SQLite databases & WAL/journal sidecars
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# OS & editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*~
